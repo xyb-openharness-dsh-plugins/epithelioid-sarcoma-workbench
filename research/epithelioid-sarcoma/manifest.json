@@ -1,0 +1,72 @@
+{
+  "topic": "epithelioid sarcoma (INI1 / SMARCB1 / Tazemetostat)",
+  "year": "2026",
+  "snapshotDate": "2026-11-26",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "epithelioid sarcoma",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "epithelioid sarcoma OR tazemetostat OR SMARCB1",
+      "note": "联合检索"
+    },
+    {
+      "keyword": "tazemetostat sarcoma",
+      "note": "EZH2 抑制剂"
+    },
+    {
+      "keyword": "SMARCB1 INI1 sarcoma",
+      "note": "SMARCB1/INI1 缺失"
+    },
+    {
+      "keyword": "上皮样肉瘤",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 48,
+  "relevantCount": 21,
+  "dbCount": 48,
+  "sourceStatusRows": 35,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "SUCCESS"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "9aac168c8bf03a22581e83636e23110f6b474b920313253d868a25fd1409e5e4"
+    },
+    "epithelioid-sarcoma_trials_2026.sqlite": {
+      "sha256": "d1a2d553221136009a7b0fc993bb7b5c68de5b0c5dc95b358e26b10a2dce1824"
+    }
+  }
+}

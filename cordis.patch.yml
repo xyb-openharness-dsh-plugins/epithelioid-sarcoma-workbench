@@ -1,0 +1,5 @@
+- insert:
+    - id: epithelioid-sarcoma-main
+      name: "@xyb-community/epithelioid-sarcoma-workbench"
+      config:
+        root: !!js dshHomePath('epithelioid-sarcoma')

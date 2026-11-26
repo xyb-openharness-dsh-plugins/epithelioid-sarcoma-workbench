@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/epithelioid-sarcoma-workbench",
+  "title": "小皮宝工作台 · 上皮样肉瘤",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/epithelioid-sarcoma-workbench",
+  "description": "上皮样肉瘤（INI1/SMARCB1缺失）患者与照护者工作台：病理与基因溯源、血象与肝酶趋势、Tazemetostat靶向治疗泳道、淋巴结/胸部随访与临床研究匹配",
+  "slug": "epithelioid-sarcoma",
+  "targetUsers": "上皮样肉瘤（远端型/近端型）患者及照护者",
+  "scenario": "INI1/SMARCB1缺失确认、广泛切除切缘与淋巴结随访、EZH2抑制剂他泽司他用药监测、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "INI1病理与分型建档",
+    "血常规与肝酶双轨监测",
+    "Tazemetostat用药与淋巴结随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}
